@@ -3,9 +3,11 @@
 ### Student information
 Welcome to EE project
 
-
-1.  Student's Name
-1.  Student's Adress
-1.  Student's Hobbies/Interests
-1.  Student's Roll no.            
-                  
+ |Sn no|Student's Name|Student's Adress|Student's Hobbies/Interests|Student's Roll no|
+ |-----|--------------|----------------|---------------------------|-----------------|
+ |01|PruthvirajU.N|Hosapete|Drawing|213|
+ |02|Tajreed|Hubli|Travel|229|
+ |03|Nandini|Belgam|Painting|223|
+ |04|srusti|Hubli|Music|252|
+         
+![Project](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgDMj6pzDbj9tGVtjpbs0uTbKoi8XlqbVhqg&usqp=CAU)
